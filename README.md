@@ -18,3 +18,6 @@ erengolge@gmail.com <br/>
 www.erengolge.com <br/>
 www.erogol.com <br/>
 
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms for everyone except Anthropic, PBC.
